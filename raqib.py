@@ -107,7 +107,7 @@ def report(db: sqlite3.Connection, sites: list[Site]) -> str:
                     f"<td>{uptime:.1f}%</td><td class=marks>{marks}</td><td>{datetime.fromtimestamp(at):%d/%m %H:%M}</td></tr>")
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Raqib report</title><style>
-:root{{color-scheme:light;--page:#f4f1e8;--surface:#fdfbf5;--line:#d9d3c2;--text:#1c2130;--muted:#565c6b;--brand:#1f45b8;--on-brand:#fdfbf5;--good:#1d6b3a;--bad:#a92c22}}
+:root{{color-scheme:light;--page:#f6f8f6;--surface:#fff;--line:#dde4df;--text:#14211b;--muted:#55635b;--brand:#0d6847;--on-brand:#fff;--good:#1a7040;--bad:#b3261e}}
 body{{font:16px/1.6 system-ui,sans-serif;background:var(--page);color:var(--text);max-width:1000px;margin:auto;padding:28px}}
 table{{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:8px;border-spacing:0;padding:12px}}td,th{{text-align:left;padding:12px;border-bottom:1px solid var(--line)}}
 small{{color:var(--muted)}}.marks i{{display:inline-block;width:5px;height:22px;margin-right:2px;border-radius:2px}}.up{{background:var(--good)}}.down{{background:var(--bad)}}

@@ -1,8 +1,7 @@
 [[site]]
 name = "Mizan demo"
-url = "https://mizan-demo-ydcu.onrender.com/api/health"
-contains = "true"
-timeout = 90  # the free server may need a minute to wake up
+url = "https://benchachourb.github.io/mizan/"
+contains = "Mizan"
 
 [[site]]
 name = "Portfolio"
