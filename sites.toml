@@ -1,0 +1,10 @@
+[[site]]
+name = "Mizan demo"
+url = "https://mizan-demo-ydcu.onrender.com/api/health"
+contains = "true"
+timeout = 90  # the free server may need a minute to wake up
+
+[[site]]
+name = "Portfolio"
+url = "https://benchachourb.github.io/"
+contains = "benchachourb"
